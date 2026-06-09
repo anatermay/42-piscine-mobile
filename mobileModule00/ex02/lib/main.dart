@@ -36,7 +36,7 @@ class _CalculatorState extends State<Calculator> {
 					children: <Widget>[
 						Container(
 							alignment: Alignment.topRight,
-							//height: MediaQuery.of(context).size.height * 0.24,
+							height: MediaQuery.of(context).size.height * 0.24,
 							padding: EdgeInsets.all(16.0),
 							color: mySecondSecondaryColor,
 							child: Column(
