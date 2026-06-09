@@ -36,14 +36,14 @@ class _CalculatorState extends State<Calculator> {
 					children: <Widget>[
 						Container(
 							alignment: Alignment.topRight,
-							height: MediaQuery.of(context).size.height * 0.30,
+							height: MediaQuery.of(context).size.height * 0.24,
 							padding: EdgeInsets.all(16.0),
 							color: mySecondSecondaryColor,
 							child: Column(
 								children: [
 									Text(expression, style: GoogleFonts.pixelifySans(color: mySecondMainColor, fontSize: 42)),
 									SizedBox(height: 42),
-									Text(result, style: GoogleFonts.pixelifySans(color: mySecondMainColor, fontSize: 42)),
+									Text(result, style: GoogleFonts.pixelifySans(color: mySecondMainColor, fontSize: 42, fontWeight: FontWeight.bold)),
 								]
 							),
 						),
