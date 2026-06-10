@@ -9,7 +9,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
-  google_fonts: ^6.2.1 # O la versión más reciente
+  google_fonts: ^6.2.0 # O la versión más reciente
 
 dev_dependencies:
   flutter_test:
