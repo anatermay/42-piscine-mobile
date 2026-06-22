@@ -4,3 +4,6 @@
 [submodule "mobileModule00"]
 	path = mobileModule00
 	url = git@github.com:anatermay/mobileModule00.git
+[submodule "mobileModule02"]
+	path = mobileModule02
+	url = git@github.com:anatermay/mobileModule02.git
